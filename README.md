@@ -1,6 +1,6 @@
-# Portfolio
+# whoami
 
-Personal portfolio website built with [Astro](https://astro.build/) and hosted on [Cloudflare](https://www.cloudflare.com/).
+Personal website built with [Astro](https://astro.build/) and hosted on [Cloudflare](https://www.cloudflare.com/).
 
 ## License
 
