@@ -1,169 +1,28 @@
 ---
-const description =
-  "Reshad Ahammed Ayon is a web developer based in Dhaka, Bangladesh. Discover his interests, background, the story behind rxvn.cc, and how to get in touch.";
-
-const schema = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://rxvn.cc/#website",
-      url: "https://rxvn.cc/",
-      name: "rxvn.cc",
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": "https://rxvn.cc/",
-      mainEntity: {
-        "@type": "Person",
-        "@id": "https://rxvn.cc/#person",
-        name: "Reshad Ahammed Ayon",
-        alternateName: "rxvn",
-        jobTitle: "Web Developer",
-        description: "Web developer based in Dhaka, Bangladesh.",
-        knowsAbout: [
-          "Open-Source Software",
-          "Frontend Development",
-          "Backend Development",
-        ],
-        sameAs: "https://github.com/rxvncc",
-      },
-    },
-  ],
-};
+const title = "rxvn.cc";
+const description = "A web developer from Bangladesh.";
 ---
 
-<style is:global>
-  * {
-    box-sizing: border-box;
-    margin: 0;
-  }
-
-  body {
-    min-height: 100svh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-
-    padding: 1.5rem;
-
-    background: Canvas;
-    color: CanvasText;
-
-    font-family: monospace;
-    font-size: 1rem;
-    line-height: 1.7;
-  }
-
-  main,
-  footer {
-    width: 100%;
-    max-width: 64ch;
-    margin-inline: auto;
-  }
-
-  main {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  footer {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem 1.5rem;
-    margin-top: 2rem;
-  }
-
-  a {
-    color: inherit;
-    text-underline-offset: 0.25em;
-    text-decoration-color: GrayText;
-  }
-
-  a:hover {
-    text-decoration-color: currentColor;
-  }
-
-  a:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 4px;
-  }
-
-  @media (max-width: 639px) {
-    body {
-      justify-content: flex-start;
-    }
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    a {
-      transition: text-decoration-color 150ms ease;
-    }
-  }
-</style>
-
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>rxvn.cc</title>
+    <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href="https://rxvn.cc/" />
     <meta name="color-scheme" content="light dark" />
-    <meta property="og:type" content="profile" />
-    <meta property="og:site_name" content="rxvn.cc" />
-    <meta property="og:title" content="Reshad Ahammed Ayon" />
-    <meta property="og:description" content={description} />
-    <meta property="og:url" content="https://rxvn.cc/" />
-    <meta property="og:image" content="https://rxvn.cc/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta
-      property="og:image:alt"
-      content="Reshad Ahammed Ayon, Web Developer, rxvn.cc"
-    />
-    <meta property="profile:first_name" content="Reshad" />
-    <meta property="profile:last_name" content="Ahammed Ayon" />
-    <meta property="profile:username" content="rxvncc" />
-    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <script
-      is:inline
-      type="application/ld+json"
-      set:html={JSON.stringify(schema)}
-    />
   </head>
   <body>
     <main>
-      <p>
-        My name is Reshad Ahammed Ayon. I'm a web developer based in Dhaka,
-        Bangladesh. I work across the stack, using whatever tools make the most
-        sense for the job.
-      </p>
-      <p>
-        I love open-source software, native applications, and systems
-        programming, though I don't have much experience with them yet.
-      </p>
-      <p>
-        If you're wondering about rxvn.cc, rxvn is a numeronym, similar to i18n.
-        It uses the first and last letters of my name, with the 15 letters in
-        between represented by XV, the Roman numeral for 15. I chose .cc for its
-        short length and affordability, bringing the entire domain to just seven
-        characters.
-      </p>
-      <p>
-        I try to use rxvncc as my username across platforms. It's simply the
-        domain without the dot, making it a convenient alternative when rxvn is
-        already taken or periods aren't allowed.
-      </p>
-      <p>Email is my preferred way to communicate.</p>
+      <p>My name is Reshad Ahammed Ayon.</p>
+      <p>I'm a web developer from Bangladesh.</p>
+      <p>I usually go by rxvncc online.</p>
+      <p>Email is the best way to reach me.</p>
+      <p>contact [at] rxvn [dot] cc</p>
     </main>
-    <footer>
-      <a href="mailto:contact@rxvn.cc">contact@rxvn.cc</a>
-      <a href="https://github.com/rxvncc">github.com/rxvncc</a>
-    </footer>
   </body>
 </html>
