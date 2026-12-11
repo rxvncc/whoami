@@ -1,6 +1,6 @@
 # whoami
 
-Personal website built with [Astro](https://astro.build/) and hosted on [Cloudflare](https://www.cloudflare.com/).
+Personal website hosted on [Cloudflare](https://www.cloudflare.com/).
 
 ## License
 
